@@ -1,0 +1,471 @@
+{
+  "demos": [
+    {
+      "id": "D01",
+      "title": "Tell a story in two photos",
+      "products": [
+        "iPhone 18 Pro",
+        "iPhone 18 Pro Max"
+      ],
+      "topics": [
+        "photography",
+        "family",
+        "travel"
+      ],
+      "invitation": "Let’s use one wide photo to set the scene and one detail to show what matters.",
+      "setup": [
+        "Unlocked store unit; camera available; sample object; opening gesture may be configured for two clicks.",
+        "Camera Control settings enabled; physical access to control; rehearse light-press gesture."
+      ],
+      "steps": [
+        "Arrange two sample objects with enough room to include their surroundings.",
+        "Open Camera with Camera Control and take a wide photo showing where the objects are.",
+        "Ask the customer which detail they want someone to notice first.",
+        "Have them use Camera Control’s Zoom setting to frame that detail, then capture the second photo.",
+        "Compare both photos. Ask which would introduce the scene and which tells you what to look at."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/iphone/use-the-camera-control-iph0c397b154/ios",
+        "https://www.apple.com/iphone-18-pro/"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "D03",
+      "title": "Can we stay under budget?",
+      "products": [
+        "iPad mini",
+        "iPad Pro"
+      ],
+      "topics": [
+        "learning",
+        "budgeting",
+        "productivity"
+      ],
+      "invitation": "Let’s see what happens to a weekend budget when one expense changes.",
+      "setup": [
+        "Calculator with Math Notes; results enabled; compatible paired Pencil for handwriting, or use keyboard."
+      ],
+      "steps": [
+        "Open Math Notes in Calculator and start a sample note.",
+        "Enter a sample budget of 100 and three expenses of 24, 36, and 18.",
+        "On a new line enter 100 − (24 + 36 + 18) = to show the remaining budget.",
+        "Ask the customer to raise one expense or replace it with a cheaper option. Edit the corresponding number in the calculation.",
+        "Compare the new amount left with the original and ask which plan they would pick."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/ipad/solve-math-with-math-notes-ipadeb38d0f8/ipados"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "D04",
+      "title": "Sketch two ways to arrange a room",
+      "products": [
+        "iPad mini",
+        "iPad Pro"
+      ],
+      "topics": [
+        "creativity",
+        "note-taking"
+      ],
+      "invitation": "Let’s sketch a room and see which layout leaves a clearer path.",
+      "setup": [
+        "Notes editable; paired compatible Pencil optional; use a temporary demo note."
+      ],
+      "steps": [
+        "Open a sample note and enter drawing mode with a compatible Pencil or your finger.",
+        "Draw two simple floor plans with a doorway and a table.",
+        "Ask the customer to place a chair in a different spot on each plan.",
+        "Switch color and trace a route from the doorway through each room.",
+        "Compare where the routes get cramped and circle the layout the customer prefers."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/ipad/add-drawings-and-handwriting-ipada87a6078/ipados"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "D05",
+      "title": "Plan your next glance with Smart Stack",
+      "products": [
+        "Apple Watch SE 3",
+        "Apple Watch Series 12"
+      ],
+      "topics": [
+        "convenience",
+        "organization"
+      ],
+      "invitation": "Let’s find what you would want to see before heading out.",
+      "setup": [
+        "Watch unlocked; Smart Stack available; prepared widgets; live data may need connectivity."
+      ],
+      "steps": [
+        "Start at the watch face on a prepared watch with useful sample widgets.",
+        "Ask whether the customer would first check the weather or their next appointment.",
+        "Have them turn the Digital Crown upward to open Smart Stack and find their chosen widget.",
+        "Open its app and compare what the glance showed with the detail available inside the app.",
+        "Go back to the watch face and let the customer repeat the route with a different widget."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/watch/see-widgets-in-the-smart-stack-apdecf142fb9/27/watchos/27"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "D06",
+      "title": "Put your most-used shortcut on the watch face",
+      "products": [
+        "Apple Watch SE 3",
+        "Apple Watch Series 12"
+      ],
+      "topics": [
+        "personalization",
+        "convenience"
+      ],
+      "invitation": "Let’s choose what should be one tap away on your watch.",
+      "setup": [
+        "Editing allowed; supported face; record original complication before changing it."
+      ],
+      "steps": [
+        "Ask the customer to choose between two available complications, such as a timer and weather.",
+        "Touch and hold a prepared watch face, choose Edit, then open its complications screen.",
+        "Select a slot and turn the Digital Crown to choose the customer’s shortcut.",
+        "Save, return to the face, and let the customer tap the shortcut.",
+        "Compare it with the way they would usually get there and restore the original face after the demo."
+      ],
+      "sources": [
+        "https://support.apple.com/en-tj/guide/watch/apd8d0b9c582/watchos"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "D07",
+      "title": "Frame a group photo from your wrist",
+      "products": [
+        "Apple Watch SE 3",
+        "Apple Watch Series 12",
+        "iPhone 18 Pro",
+        "iPhone 18 Pro Max"
+      ],
+      "topics": [
+        "photography",
+        "family"
+      ],
+      "invitation": "Let’s take a group-style photo without leaving anyone behind the camera.",
+      "setup": [
+        "Already paired iPhone and Watch within Bluetooth range; camera access; secure phone placement."
+      ],
+      "steps": [
+        "Place the paired iPhone securely facing approved props or willing participants.",
+        "Open Camera Remote on Apple Watch and inspect its live preview.",
+        "Ask the customer which subject should be centered. Adjust the scene while watching the preview.",
+        "Have the customer tap the shutter and use the countdown to get into position if appropriate.",
+        "Review the result on the iPhone and compare it with the framing they saw on their wrist."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/watch/camera-remote-apda6e61c287/27/watchos/27"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "D08",
+      "title": "Plan a trip with two windows in view",
+      "products": [
+        "MacBook Pro",
+        "MacBook Neo"
+      ],
+      "topics": [
+        "productivity",
+        "learning"
+      ],
+      "invitation": "Let’s compare a place in Maps while keeping your shortlist visible.",
+      "setup": [
+        "Compatible macOS tiling menus; two resizable app windows; no personal documents."
+      ],
+      "steps": [
+        "Open Maps and a sample Notes shortlist on the Mac.",
+        "Use the green window button’s tiling controls to arrange them side by side.",
+        "Ask the customer to pick one of two sample places and find it in Maps.",
+        "Have them add a detail they learned to the shortlist while both windows are visible.",
+        "Compare which window needs more room and try a different arrangement if helpful."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/27/mac/27"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "D09",
+      "title": "Work out what you need to connect",
+      "products": [
+        "MacBook Pro",
+        "MacBook Neo"
+      ],
+      "topics": [
+        "accessories",
+        "workstation",
+        "creative-work"
+      ],
+      "invitation": "Let’s match your display, charger, or accessories to the Mac you’d use.",
+      "setup": [
+        "Both exact configurations identified; hardware references open; optional approved display and cable. Do not infer performance from connector shape."
+      ],
+      "steps": [
+        "Ask the customer to choose two connections that matter to their setup.",
+        "Identify the exact MacBook Neo and MacBook Pro models and open their Apple hardware tours.",
+        "Invite the customer to locate a documented port for each accessory on both models.",
+        "For a display, check the model’s published display compatibility as well as the connector.",
+        "Write down which connections work directly and which require an adapter or a different setup."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/macbook-neo/take-a-tour-of-macbookneo-apd1628f4eb7/2026/mac/27",
+        "https://support.apple.com/guide/macbook-pro/take-a-tour-of-macbookpro-apd921215d6c/2026/mac/27",
+        "https://www.apple.com/macbook-pro/specs/"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "D10",
+      "title": "Control the room’s music without your phone",
+      "products": [
+        "HomePod"
+      ],
+      "topics": [
+        "music",
+        "convenience"
+      ],
+      "invitation": "Let’s play a short playlist and see which controls are within reach.",
+      "setup": [
+        "Configured HomePod; store-approved sample audio; accessible touch surface; controls differ with VoiceOver."
+      ],
+      "steps": [
+        "Start an approved playlist with two recognizable tracks on HomePod.",
+        "Ask the customer to imagine pausing for a conversation, then let them pause and resume with a tap.",
+        "Have them lower the volume to a level they would choose for the room.",
+        "Ask them to advance to the next track using the top controls.",
+        "Confirm the new track and volume together. Restore the original playback state."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/homepod/use-touch-controls-apd7ba1aa325/1.0/homepod/1.0"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "D11",
+      "title": "Move a playlist from your phone to the room",
+      "products": [
+        "HomePod",
+        "iPhone 18 Pro",
+        "iPhone 18 Pro Max",
+        "iPad mini",
+        "iPad Pro"
+      ],
+      "topics": [
+        "music",
+        "podcasts"
+      ],
+      "invitation": "Let’s choose where your music plays without changing the track.",
+      "setup": [
+        "Configured reachable HomePod; permitted AirPlay access; compatible network; approved sample audio."
+      ],
+      "steps": [
+        "Start an approved sample track on iPhone or iPad.",
+        "Ask whether the customer wants the sample on their device or on the prepared HomePod.",
+        "From the playback controls, open AirPlay and select the HomePod.",
+        "Compare the playback destination shown on screen with where the sound is coming from.",
+        "Have the customer select the original output and confirm the track is playing there again."
+      ],
+      "sources": [
+        "https://support.apple.com/en-euro/guide/homepod/apdfb81a72e4/homepod"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "D12",
+      "title": "Set the room for reading or relaxing",
+      "products": [
+        "HomePod"
+      ],
+      "topics": [
+        "smart-home",
+        "convenience"
+      ],
+      "invitation": "Let’s try a room change you could use at the end of the day.",
+      "setup": [
+        "Live demonstration requires a configured compatible light, HomePod, network and Siri; no prepared accessory means explanation only.",
+        "Requires a working, configured demo accessory. Use a verbal scenario if none is available."
+      ],
+      "steps": [
+        "Verify the named demo light responds in Home before inviting the customer to try.",
+        "Ask the customer to choose a reading or relaxing setup.",
+        "Have them use the configured Siri command on HomePod to turn the light on or off. Change brightness only if the accessory supports it.",
+        "Observe the physical change and compare the light state shown in Home.",
+        "Restore the light to its original state."
+      ],
+      "sources": [
+        "https://support.apple.com/en-is/guide/homepod/apd8085c1032/homepod"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "maps-offline",
+      "title": "Prepare a map before you lose service",
+      "products": [
+        "iPhone"
+      ],
+      "topics": [
+        "travel",
+        "Maps"
+      ],
+      "invitation": "Let’s save the part of your trip where you might lose signal.",
+      "setup": [
+        "Confirm Offline Maps is available on this iPhone and in the selected region.",
+        "Use Wi-Fi and check available storage. Download only a small sample area."
+      ],
+      "steps": [
+        "Open Maps. Touch and hold the destination area until a pin appears, then tap Download.",
+        "Adjust the area. Show how a smaller selection reduces the download size.",
+        "Ask the customer to choose a boundary that includes the stops they expect to visit.",
+        "Download the area and wait for it to appear in Offline Maps.",
+        "If your demo unit permits it, verify a sample route without network access, then restore connectivity."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/iphone/download-offline-maps-iphcfb5f5bc6/27/ios/27",
+        "https://www.youtube.com/watch?v=0hi0aKYR6R8&t=198s"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "travel-story",
+      "title": "A trip becomes a travel guide",
+      "products": [
+        "iPhone",
+        "iPad mini",
+        "iPad Pro",
+        "MacBook Pro"
+      ],
+      "topics": [
+        "travel",
+        "productivity"
+      ],
+      "invitation": "You mentioned traveling. Let’s bring your places, ideas, and plans together in one guide.",
+      "setup": [
+        "Original workflow draft; rehearse each transition on the selected device.",
+        "Maps, Notes, and Pages installed; use fictional trip details.",
+        "Allow about 5–8 minutes. Use manual copy and paste if sharing options differ."
+      ],
+      "steps": [
+        "In Maps, search for a sample destination and choose one place the customer would like to visit.",
+        "Copy or share the place link into a new demo note. If Notes is not offered, copy the link and paste it manually.",
+        "In Notes, add headings for Places, Plans, and Packing. Add two sample items.",
+        "Create a blank Pages document. Copy the selected sample text from Notes and paste it into Pages.",
+        "Format a trip title and headings. Invite the customer to change the title or add one activity.",
+        "Preview the document’s sharing options without sending it. Ask how they would personalize their own guide."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/iphone/iph02f94fc1c/ios"
+      ],
+      "status": "Original cross-app concept · exact steps need device rehearsal",
+      "kind": "Guided Discovery"
+    },
+    {
+      "id": "pro-aperture",
+      "title": "See how aperture changes a photo",
+      "products": [
+        "iPhone 18 Pro",
+        "iPhone 18 Pro Max"
+      ],
+      "topics": [
+        "photography",
+        "creativity"
+      ],
+      "invitation": "Let’s see how much of the background you can keep sharp.",
+      "setup": [
+        "Place a sample object in front of a detailed background. Use the Main camera in Photo mode."
+      ],
+      "steps": [
+        "Frame the object and tap it to focus. Keep your distance and composition consistent.",
+        "Open Camera Controls, choose Lens Aperture, and capture a photo at a wider setting.",
+        "Have the customer choose a narrower aperture, take a second photo, and compare the background detail.",
+        "Return Lens Aperture to Auto."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/iphone/use-advanced-camera-tools-ipht182e41vsz41/ios"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Quick Reveal"
+    },
+    {
+      "id": "duo-continuity",
+      "title": "Continue on the larger screen",
+      "products": [
+        "iPhone Duo"
+      ],
+      "topics": [
+        "productivity",
+        "travel"
+      ],
+      "invitation": "Let’s start on the outside screen and get more room when you unfold the phone.",
+      "setup": [
+        "Rehearse the transition in Maps on the demo unit before using this walkthrough."
+      ],
+      "steps": [
+        "On the closed Duo, open Maps and choose a sample place.",
+        "Ask the customer to unfold the phone and check that they are still looking at the same place.",
+        "Compare what is visible on each display and ask when they would choose the larger view."
+      ],
+      "sources": [
+        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/"
+      ],
+      "status": "Needs in-store rehearsal",
+      "kind": "Quick Reveal"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Camera Control can adjust settings such as zoom as well as take a photo.",
+      "demoID": "D01"
+    },
+    {
+      "text": "Math Notes accepts typed expressions as well as handwritten ones.",
+      "demoID": "D03"
+    },
+    {
+      "text": "Notes supports drawing with a finger as well as a compatible Apple Pencil.",
+      "demoID": "D04"
+    },
+    {
+      "text": "Smart Stack can be opened from the watch face by turning the Digital Crown upward.",
+      "demoID": "D05"
+    },
+    {
+      "text": "Apple Watch Camera Remote uses the iPhone camera, with the Watch serving as a viewfinder and remote.",
+      "demoID": "D07"
+    },
+    {
+      "text": "On Mac, hovering over the green window button reveals layout choices.",
+      "demoID": "D08"
+    },
+    {
+      "text": "The two USB-C ports on MacBook Neo have different capabilities; its left USB 3 port supports an external display.",
+      "demoID": "D09"
+    },
+    {
+      "text": "HomePod’s touch surface can pause playback with one tap and skip a track with two.",
+      "demoID": "D10"
+    }
+  ]
+}
