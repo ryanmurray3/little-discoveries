@@ -2,34 +2,159 @@
   "demos": [
     {
       "id": "D01",
-      "title": "Tell a story in two photos",
+      "title": "Keep the subject sharp and the light intentional",
       "products": [
-        "iPhone 18 Pro",
-        "iPhone 18 Pro Max"
+        "iPhone"
       ],
       "topics": [
         "photography",
         "family",
-        "travel"
+        "Camera",
+        "focus",
+        "exposure"
       ],
-      "invitation": "Let’s use one wide photo to set the scene and one detail to show what matters.",
+      "invitation": "Would you like more control over a family photo or a bright scene? Let’s choose what stays in focus and adjust the brightness together.",
       "setup": [
-        "Unlocked store unit; camera available; sample object; opening gesture may be configured for two clicks.",
-        "Camera Control settings enabled; physical access to control; rehearse light-press gesture."
+        "Use Photo mode on an iPhone with a still sample object and a bright background.",
+        "Invite the customer to pick up a phone and use the same sample scene."
       ],
       "steps": [
-        "Arrange two sample objects with enough room to include their surroundings.",
-        "Open Camera with Camera Control and take a wide photo showing where the objects are.",
-        "Ask the customer which detail they want someone to notice first.",
-        "Have them use Camera Control’s Zoom setting to frame that detail, then capture the second photo.",
-        "Compare both photos. Ask which would introduce the scene and which tells you what to look at."
+        "Frame a still object in Camera. Tap the subject to set the focus area.",
+        "Touch and hold the subject until AE/AF Lock appears. Keep the distance to the subject steady.",
+        "Drag the exposure control beside the focus area up or down. Compare how the subject and background look.",
+        "Invite the customer to choose a brightness and take a photo. Ask which version suits their scene.",
+        "Tap the screen to release the lock. Explain when they might use this for a still subject in tricky light."
       ],
       "sources": [
-        "https://support.apple.com/guide/iphone/use-the-camera-control-iph0c397b154/ios",
-        "https://www.apple.com/iphone-18-pro/"
+        "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios"
+      ],
+      "status": "Apple guide reference · rehearse on the demo device",
+      "kind": "single",
+      "keywords": [
+        "photos",
+        "photo",
+        "pictures",
+        "picture",
+        "better",
+        "bright",
+        "lighting",
+        "camera",
+        "kids",
+        "children",
+        "portrait"
+      ]
+    },
+    {
+      "id": "D02",
+      "title": "Find the framing that tells the story",
+      "products": [
+        "iPhone with Camera Control"
+      ],
+      "topics": [
+        "photography",
+        "creativity"
+      ],
+      "invitation": "Do you want to show the whole setting or highlight one detail? Let’s use Camera Control zoom to compare both.",
+      "setup": [
+        "Requires an iPhone with Camera Control and Zoom enabled in its controls. Rehearse the light-press gesture on the exact demo unit."
+      ],
+      "steps": [
+        "Invite the customer to pick up a compatible iPhone. Open Camera in Photo mode and choose a sample subject.",
+        "Lightly press Camera Control twice to show its controls. Slide to Zoom, then lightly press to select it.",
+        "Slide to change the framing. Compare a wider scene with a closer view of the same subject.",
+        "Let the customer choose their framing and capture it. Ask what they want someone to notice first."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/iphone/use-the-camera-control-iph0c397b154/ios"
       ],
       "status": "Needs in-store rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "single",
+      "keywords": [
+        "photos",
+        "photo",
+        "pictures",
+        "camera",
+        "zoom",
+        "composition",
+        "better"
+      ]
+    },
+    {
+      "id": "live-photo-moment",
+      "title": "Find the moment you missed with Live Photos",
+      "products": [
+        "iPhone"
+      ],
+      "topics": [
+        "photography",
+        "family",
+        "Live Photos"
+      ],
+      "invitation": "Ever catch a blink instead of a smile? Let’s explore the nearby moments in a Live Photo and choose a different key photo.",
+      "setup": [
+        "Use a sample Live Photo with visible movement; avoid a portrait effect for this exercise.",
+        "To capture a sample, use Photo mode with Live Photos enabled on a supported iPhone."
+      ],
+      "steps": [
+        "Invite the customer to pick up a phone. Open a sample Live Photo in Photos and press and hold it to see the movement.",
+        "Choose Edit, then the Live Photo control to view its frames.",
+        "Move through the frames, choose a useful moment, and select Make Key Photo.",
+        "Tap Done. Compare the chosen moment and ask when this would help with their own photos."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/iphone/iphd8dbb3291/ios"
+      ],
+      "status": "Apple guide reference · rehearse on the demo device",
+      "kind": "single",
+      "keywords": [
+        "photo",
+        "photos",
+        "pictures",
+        "kids",
+        "children",
+        "blink",
+        "smile",
+        "camera",
+        "better"
+      ]
+    },
+    {
+      "id": "live-photo-motion",
+      "title": "Turn everyday motion into a long exposure",
+      "products": [
+        "iPhone"
+      ],
+      "topics": [
+        "photography",
+        "creativity",
+        "Live Photos"
+      ],
+      "invitation": "Would you like a different look for moving water or a busy scene? Let’s turn a Live Photo into a long-exposure effect.",
+      "setup": [
+        "Prepare a sample Live Photo with movement and a steady background.",
+        "Use a supported iPhone; effects depend on the captured scene."
+      ],
+      "steps": [
+        "Open the sample Live Photo in Photos. Invite the customer to press and hold it to see the original movement.",
+        "Open the Live menu and choose Long Exposure.",
+        "Compare how moving and stationary parts of the scene look. Let the customer try another available effect.",
+        "Ask which scene they would like to try. Return the sample to Live after the demo if needed."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/iphone/iphd8dbb3291/ios"
+      ],
+      "status": "Apple guide reference · rehearse on the demo device",
+      "kind": "single",
+      "keywords": [
+        "photo",
+        "photos",
+        "camera",
+        "water",
+        "motion",
+        "creative",
+        "effects",
+        "travel"
+      ]
     },
     {
       "id": "D03",
@@ -58,7 +183,16 @@
         "https://support.apple.com/guide/ipad/solve-math-with-math-notes-ipadeb38d0f8/ipados"
       ],
       "status": "Needs in-store rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "Guided Discovery",
+      "scope": "single",
+      "keywords": [
+        "budget",
+        "cost",
+        "costs",
+        "money",
+        "calculate",
+        "math"
+      ]
     },
     {
       "id": "D04",
@@ -86,7 +220,15 @@
         "https://support.apple.com/guide/ipad/add-drawings-and-handwriting-ipada87a6078/ipados"
       ],
       "status": "Needs in-store rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "Guided Discovery",
+      "scope": "single",
+      "keywords": [
+        "draw",
+        "drawing",
+        "sketch",
+        "ideas",
+        "pencil"
+      ]
     },
     {
       "id": "D05",
@@ -114,7 +256,9 @@
         "https://support.apple.com/guide/watch/see-widgets-in-the-smart-stack-apdecf142fb9/27/watchos/27"
       ],
       "status": "Needs in-store rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "Guided Discovery",
+      "scope": "single",
+      "keywords": []
     },
     {
       "id": "D06",
@@ -142,7 +286,9 @@
         "https://support.apple.com/en-tj/guide/watch/apd8d0b9c582/watchos"
       ],
       "status": "Needs in-store rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "Guided Discovery",
+      "scope": "single",
+      "keywords": []
     },
     {
       "id": "D07",
@@ -172,7 +318,16 @@
         "https://support.apple.com/guide/watch/camera-remote-apda6e61c287/27/watchos/27"
       ],
       "status": "Needs in-store rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "Guided Discovery",
+      "scope": "compound",
+      "keywords": [
+        "group",
+        "photos",
+        "photo",
+        "family",
+        "timer",
+        "selfie"
+      ]
     },
     {
       "id": "D08",
@@ -200,7 +355,15 @@
         "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/27/mac/27"
       ],
       "status": "Needs in-store rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "Guided Discovery",
+      "scope": "single",
+      "keywords": [
+        "multitasking",
+        "study",
+        "research",
+        "windows",
+        "notes"
+      ]
     },
     {
       "id": "D09",
@@ -231,7 +394,9 @@
         "https://www.apple.com/macbook-pro/specs/"
       ],
       "status": "Needs in-store rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "Guided Discovery",
+      "scope": "single",
+      "keywords": []
     },
     {
       "id": "D10",
@@ -258,7 +423,9 @@
         "https://support.apple.com/guide/homepod/use-touch-controls-apd7ba1aa325/1.0/homepod/1.0"
       ],
       "status": "Needs in-store rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "Guided Discovery",
+      "scope": "single",
+      "keywords": []
     },
     {
       "id": "D11",
@@ -289,7 +456,14 @@
         "https://support.apple.com/en-euro/guide/homepod/apdfb81a72e4/homepod"
       ],
       "status": "Needs in-store rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "Guided Discovery",
+      "scope": "compound",
+      "keywords": [
+        "speaker",
+        "audio",
+        "listening",
+        "songs"
+      ]
     },
     {
       "id": "D12",
@@ -317,7 +491,9 @@
         "https://support.apple.com/en-is/guide/homepod/apd8085c1032/homepod"
       ],
       "status": "Needs in-store rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "Guided Discovery",
+      "scope": "compound",
+      "keywords": []
     },
     {
       "id": "maps-offline",
@@ -346,7 +522,16 @@
         "https://www.youtube.com/watch?v=0hi0aKYR6R8&t=198s"
       ],
       "status": "Needs in-store rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "Guided Discovery",
+      "scope": "single",
+      "keywords": [
+        "trip",
+        "holiday",
+        "vacation",
+        "plan",
+        "planning",
+        "journey"
+      ]
     },
     {
       "id": "travel-story",
@@ -379,7 +564,56 @@
         "https://support.apple.com/guide/iphone/iph02f94fc1c/ios"
       ],
       "status": "Original cross-app concept · exact steps need device rehearsal",
-      "kind": "Guided Discovery"
+      "kind": "Guided Discovery",
+      "scope": "compound",
+      "keywords": [
+        "trip",
+        "holiday",
+        "vacation",
+        "plan",
+        "planning",
+        "journey"
+      ]
+    },
+    {
+      "id": "photo-to-note",
+      "title": "Turn a photo into a project plan",
+      "products": [
+        "iPhone"
+      ],
+      "topics": [
+        "photography",
+        "Notes",
+        "organization",
+        "creativity"
+      ],
+      "invitation": "Have an idea for a room, garden, or project? Let’s pair a useful photo with the next steps in Notes.",
+      "setup": [
+        "Use a sample object or scene and a temporary note.",
+        "Camera, Photos, and Notes available. Rehearse the share options on this device."
+      ],
+      "steps": [
+        "Ask what the customer wants to plan. Invite them to pick up a phone and photograph a sample scene.",
+        "In Photos, open the sample image and use Share to add it to a new note in Notes.",
+        "Open the note in Notes. Give it a project title and add two actions below the photo.",
+        "Turn the actions into a checklist using Notes’ checklist control. Invite the customer to add one next step.",
+        "Review the finished photo and checklist together. Ask how they would use it for their own project."
+      ],
+      "sources": [
+        "https://support.apple.com/guide/iphone/iph3d039b67/ios"
+      ],
+      "status": "Curated Camera → Photos → Notes concept · device rehearsal pending",
+      "kind": "compound",
+      "keywords": [
+        "photo",
+        "photos",
+        "project",
+        "plan",
+        "planning",
+        "room",
+        "garden",
+        "checklist"
+      ]
     },
     {
       "id": "pro-aperture",
@@ -437,7 +671,7 @@
   "facts": [
     {
       "text": "Camera Control can adjust settings such as zoom as well as take a photo.",
-      "demoID": "D01"
+      "demoID": "D02"
     },
     {
       "text": "Math Notes accepts typed expressions as well as handwritten ones.",

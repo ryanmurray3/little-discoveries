@@ -1,10 +1,10 @@
 # Little Discoveries · Xcode test project
 
-Open `LittleDiscoveries.xcodeproj` with Xcode 26 or later and choose the **LittleDiscoveries** scheme. Select a simulator or your iPhone and press **⌘R**. For a physical iPhone, select your development team under **Signing & Capabilities**. The test app appears as **Discoveries Test** and uses a separate bundle ID, so it has its own saved drafts.
+Open `LittleDiscoveries.xcodeproj` with Xcode 26 or later and choose the **LittleDiscoveries** scheme. Select a simulator or your iPhone and press **⌘R**. For a physical iPhone, select your development team under **Signing & Capabilities**. The app now appears as **Little Discoveries** and uses `com.ryanmurray.littlediscoveries`, matching the working device build. Drafts in the earlier `editortest` app remain in that separate installation.
 
 ## Guided Editor · iPhone 14 or simulator
 
-1. Open **Create → Create your own demo → Find related demos**.
+1. Open **Create your own demo → Find related demos**.
 2. Enter **Three places listed in Notes** as the starting point and **A Pages schedule with places, activities, and travel times** as the finished result. Optionally enter **Notes → Maps → Pages** as the app sequence.
 3. Tap **Find related demos**, expand **A trip becomes a travel guide**, and add its Notes-to-Pages step.
 4. Edit or deselect a step, then tap **Add Selected**. Check the main editor for the selected steps, prerequisites, and source links. Add a title and save. Reopen the draft to check that it persisted.
