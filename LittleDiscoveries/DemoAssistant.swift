@@ -58,6 +58,10 @@ private struct InterpretedRequest {
     var needsTargetDevice: Bool
     @Guide(description: "Up to two short example answers for any missing required details. Do not fill the fields with examples.")
     var examples: String
+    @Guide(description: "Two short choices for a missing starting point.", .count(2))
+    var startingOptions: [String]
+    @Guide(description: "Two short choices for a missing finished result.", .count(2))
+    var resultOptions: [String]
 }
 
 @available(iOS 26, *)
@@ -128,6 +132,8 @@ struct DemoAssistant: View {
     @State private var guided = false
     @State private var needsDevice = false
     @State private var examples = ""
+    @State private var startingOptions = ["A photo", "A note", "A place in Maps"]
+    @State private var resultOptions = ["A checklist", "A travel plan", "A shareable document"]
     @State private var matches: [Demo] = []
     @State private var steps: [ProposedStep] = []
     @State private var outlineBrief: WalkthroughBrief?
@@ -174,11 +180,16 @@ struct DemoAssistant: View {
                     }
                 }
                 Section("Confirm the walkthrough") {
-                    TextField("Starting Point", text: editableBrief.startingPoint, axis: .vertical)
-                    TextField("Finished Result", text: editableBrief.finishedResult, axis: .vertical)
+                    if brief.startingPoint.trimmed.isEmpty {
+                        ChoiceQuestion(title: "What are we starting with?", choices: startingOptions) { editableBrief.wrappedValue.startingPoint = $0 }
+                    } else { TextField("Starting Point", text: editableBrief.startingPoint, axis: .vertical) }
+                    if brief.finishedResult.trimmed.isEmpty {
+                        ChoiceQuestion(title: "What should they end up with?", choices: resultOptions) { editableBrief.wrappedValue.finishedResult = $0 }
+                    } else { TextField("Finished Result", text: editableBrief.finishedResult, axis: .vertical) }
                     TextField("App sequence (optional)", text: editableBrief.appSequence)
-                    TextField(needsDevice ? "Target device (required)" : "Target device (if relevant)", text: editableBrief.targetDevice)
-                    if !examples.isEmpty { Text(examples).font(.footnote) }
+                    if needsDevice && brief.targetDevice.trimmed.isEmpty {
+                        ChoiceQuestion(title: "Which device?", choices: ["iPhone 18 Pro", "iPad", "Mac"]) { editableBrief.wrappedValue.targetDevice = $0 }
+                    } else { TextField("Target device", text: editableBrief.targetDevice) }
                     Button(conversational ? "Propose walkthrough" : "Find related demos", action: search)
                         .disabled(!ready || !canPropose)
                 }
@@ -199,6 +210,7 @@ struct DemoAssistant: View {
                     }
                 }
             }
+            .buttonStyle(.borderless)
             .disabled(searching)
             .navigationTitle("Combine demos")
             .navigationBarTitleDisplayMode(.inline)
@@ -319,6 +331,8 @@ struct DemoAssistant: View {
             if brief.appSequence.trimmed.isEmpty { brief.appSequence = parsed.appSequence }
             if brief.targetDevice.trimmed.isEmpty { brief.targetDevice = parsed.targetDevice }
             needsDevice = parsed.needsTargetDevice
+            startingOptions = parsed.startingOptions
+            resultOptions = parsed.resultOptions
             examples = ready ? "" : parsed.examples
             message = ready ? "Review the details, then tap Propose walkthrough." : "Fill in the missing details to continue."
         }
